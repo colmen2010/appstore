@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "name": "Example App",
+      "package": "com.example.app",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "apk": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1/example.apk",
+      "sha256": "put the sha256 of the apk here (recommended)",
+      "notes": "optional text"
+    }
+  ]
+}
